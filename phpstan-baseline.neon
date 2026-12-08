@@ -1,0 +1,109 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Call to method get_location\(\) on an unknown class Dappier_AskAi\.$#'
+			identifier: class.notFound
+			count: 2
+			path: classes/class-dappier.php
+
+		-
+			message: '#^Constant MAI_AI_PACK_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '#^Constant MINUTE_IN_SECONDS not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '#^Function dappier_get_option not found\.$#'
+			identifier: function.notFound
+			count: 2
+			path: classes/class-dappier.php
+
+		-
+			message: '#^Method Mai_AI_Pack_Dappier\:\:enqueue_styles\(\) with return type void returns string but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '#^Offset ''message'' on array\{code\: int, message\: string\} in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.offset
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '''
+				#^PHPDoc tag @param has invalid value \(integer optional `num_articles_ref` Minimum number of articles from the ref domain\. The rest of the articles will come from other sites within the RAG model\.
+				                                           Defaults to 0\.\)\: Unexpected token "optional", expected variable at offset 410 on line 8$#
+			'''
+			identifier: phpDoc.parseError
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '''
+				#^PHPDoc tag @param has invalid value \(string  optional `search_algorithm` Search algorithm for retrieving articles\.
+				                                          'semantic'\:             \(default\) retrieves contextually relevant articles based on query/URL content
+				                                          'most_recent_semantic'\: semantic search with most recent articles by publication date
+				                                          'most_recent'\:          retrieves most recent articles by publication date
+				                                          'trending'\:             retrieves articles relevant to trending keywords in past 24 hours\)\: Unexpected token "optional", expected variable at offset 861 on line 12$#
+			'''
+			identifier: phpDoc.parseError
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(string  optional `similarity_top_k` Number of results to return\.\)\: Unexpected token "optional", expected variable at offset 783 on line 11$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '''
+				#^PHPDoc tag @param has invalid value \(string  required `query`            Natural language query, keyword or URL\. If URL is specified, our AI analyzes the page context,
+				                                           summarizes and provides semantic recommendations based on the content\.\)\: Unexpected token "required", expected variable at offset 146 on line 6$#
+			'''
+			identifier: phpDoc.parseError
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(string  required `ref`              Site domain of where AI recommendations are being displayed\. Example format\: dappier\.com\)\: Unexpected token "required", expected variable at offset 645 on line 10$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '#^Parameter \$askai of method Mai_AI_Pack_Dappier\:\:add_askai_html\(\) has invalid type Dappier_AskAi\.$#'
+			identifier: class.notFound
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '#^Result of method Mai_AI_Pack_Dappier\:\:enqueue_styles\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: classes/class-dappier.php
+
+		-
+			message: '#^Constant MAI_AI_PACK_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/patterns.php
+
+		-
+			message: '#^Constant MAI_AI_PACK_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: mai-ai-pack.php
+
+		-
+			message: '#^Static property Mai_AI_Pack\:\:\$instance \(Mai_AI_Pack\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-ai-pack.php
