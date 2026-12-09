@@ -3,11 +3,11 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 
 ## Now
 
-1.0.2 is the last release. `develop` carries unreleased work: PUC 6.0, deployable-guard 1.2.0, `Requires PHP: 8.1`, and the fleet "current and consistent" pass (fleet exclusion list in `.distignore` and `.gitattributes`, PHPStan at level 5 with a day-one baseline of 19 errors, `config.platform.php` pinned to 8.1, `mai-sites.json` gitignored).
+1.0.3 is released (tag `1.0.3`): the plugin updater moved to version 6.0, plus `Requires PHP: 8.1` and the fleet pass (exclusion list, PHPStan level 5 with a 19-error baseline, platform pinned to 8.1). The three old GitHub Releases were deleted, but their tags were kept, so the updater now follows tags, matching the fleet rule for free plugins. Sites on 1.0.2 update themselves from the tag, so no push is needed. Smoke-tested on a local copy before release: the plugins page and editor loaded without errors, and the eight block patterns were byte-identical to 1.0.2.
 
 ## Next
 
-- Release from the Group B walk (fleet plan, "Releases after the pass"), when Mike approves it. Add the CHANGES.md entry then.
+- Inactive old copies (0.1.0 and 1.0.1) sit on a few sites. Deleting them is Mike's call.
 
 ## Blocked / waiting on
 

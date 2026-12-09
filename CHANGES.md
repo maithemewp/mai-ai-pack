@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 (12/9/26)
+* Changed: Updated the plugin updater to version 6.0.
+* Changed: Requires PHP 8.1.
+
 ## 1.0.2 (7/7/25)
 * Changed: Update the updater.
 * Fixed: Undefined variable when logging errors.
