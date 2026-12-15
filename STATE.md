@@ -15,8 +15,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-ai-pack` prints only the plugin name.
-- `zsh ~/Plugins/.agents/stan-baseline.sh mai-ai-pack check` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 
 ## Gotchas
