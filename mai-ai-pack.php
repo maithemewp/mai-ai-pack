@@ -4,8 +4,9 @@
  * Plugin Name:     Mai AI Pack
  * Plugin URI:      https://bizbudding.com/
  * Description:     Adds AI features to Mai Theme. Requires Mai Engine plugin.
- * Version:         1.0.3
+ * Version:         1.0.4
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -16,6 +17,16 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
+
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.1',
+		'Mai AI Pack'
+	)
+) {
+	return;
+}
 
 /**
  * Main Mai_AI_Pack Class.
@@ -92,7 +103,7 @@ final class Mai_AI_Pack {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_AI_PACK_VERSION' ) ) {
-			define( 'MAI_AI_PACK_VERSION', '1.0.3' );
+			define( 'MAI_AI_PACK_VERSION', '1.0.4' );
 		}
 
 		// Plugin Folder Path.
